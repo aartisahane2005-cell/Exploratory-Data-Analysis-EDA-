@@ -1,0 +1,382 @@
+{
+  "shape": {
+    "rows": 891,
+    "columns": 12
+  },
+  "duplicates": 0,
+  "overall_survived": 342,
+  "overall_perished": 549,
+  "overall_survival_rate_pct": 38.38,
+  "missing_values": {
+    "Age": {
+      "count": 177,
+      "pct": 19.87
+    },
+    "Cabin": {
+      "count": 687,
+      "pct": 77.1
+    },
+    "Embarked": {
+      "count": 2,
+      "pct": 0.22
+    }
+  },
+  "skewness": {
+    "Survived": 0.479,
+    "Pclass": -0.631,
+    "Age": 0.389,
+    "SibSp": 3.695,
+    "Parch": 2.749,
+    "Fare": 4.787
+  },
+  "fare_zero_count": 15,
+  "age_outliers": {
+    "q1": 20.125,
+    "median": 28.0,
+    "q3": 38.0,
+    "iqr": 17.875,
+    "lower_fence": -6.6875,
+    "upper_fence": 64.8125,
+    "outlier_count": 11,
+    "outlier_pct": 1.54,
+    "min": 0.42,
+    "max": 80.0
+  },
+  "fare_outliers": {
+    "q1": 7.9104,
+    "median": 14.4542,
+    "q3": 31.0,
+    "iqr": 23.0896,
+    "lower_fence": -26.724,
+    "upper_fence": 65.6344,
+    "outlier_count": 116,
+    "outlier_pct": 13.02,
+    "min": 0.0,
+    "max": 512.3292
+  },
+  "fare_log1p_skew": 0.395,
+  "correlation_pearson": {
+    "Survived": {
+      "Survived": 1.0,
+      "Pclass": -0.338,
+      "Age": -0.077,
+      "SibSp": -0.035,
+      "Parch": 0.082,
+      "Fare": 0.257
+    },
+    "Pclass": {
+      "Survived": -0.338,
+      "Pclass": 1.0,
+      "Age": -0.369,
+      "SibSp": 0.083,
+      "Parch": 0.018,
+      "Fare": -0.549
+    },
+    "Age": {
+      "Survived": -0.077,
+      "Pclass": -0.369,
+      "Age": 1.0,
+      "SibSp": -0.308,
+      "Parch": -0.189,
+      "Fare": 0.096
+    },
+    "SibSp": {
+      "Survived": -0.035,
+      "Pclass": 0.083,
+      "Age": -0.308,
+      "SibSp": 1.0,
+      "Parch": 0.415,
+      "Fare": 0.16
+    },
+    "Parch": {
+      "Survived": 0.082,
+      "Pclass": 0.018,
+      "Age": -0.189,
+      "SibSp": 0.415,
+      "Parch": 1.0,
+      "Fare": 0.216
+    },
+    "Fare": {
+      "Survived": 0.257,
+      "Pclass": -0.549,
+      "Age": 0.096,
+      "SibSp": 0.16,
+      "Parch": 0.216,
+      "Fare": 1.0
+    }
+  },
+  "vif": [
+    {
+      "feature": "Pclass",
+      "vif": 1.707
+    },
+    {
+      "feature": "Age",
+      "vif": 1.292
+    },
+    {
+      "feature": "SibSp",
+      "vif": 1.273
+    },
+    {
+      "feature": "Parch",
+      "vif": 1.229
+    },
+    {
+      "feature": "Fare",
+      "vif": 1.582
+    }
+  ],
+  "survival_by_sex": [
+    {
+      "group": "female",
+      "passengers": 314,
+      "survived": 233,
+      "survival_rate_pct": 74.2,
+      "median_fare": 23.0,
+      "median_age": 27.0
+    },
+    {
+      "group": "male",
+      "passengers": 577,
+      "survived": 109,
+      "survival_rate_pct": 18.89,
+      "median_fare": 10.5,
+      "median_age": 29.0
+    }
+  ],
+  "survival_by_pclass": [
+    {
+      "group": "1",
+      "passengers": 216,
+      "survived": 136,
+      "survival_rate_pct": 62.96,
+      "median_fare": 60.29,
+      "median_age": 37.0
+    },
+    {
+      "group": "2",
+      "passengers": 184,
+      "survived": 87,
+      "survival_rate_pct": 47.28,
+      "median_fare": 14.25,
+      "median_age": 29.0
+    },
+    {
+      "group": "3",
+      "passengers": 491,
+      "survived": 119,
+      "survival_rate_pct": 24.24,
+      "median_fare": 8.05,
+      "median_age": 24.0
+    }
+  ],
+  "survival_by_embarked": [
+    {
+      "group": "C",
+      "passengers": 168,
+      "survived": 93,
+      "survival_rate_pct": 55.36,
+      "median_fare": 29.7,
+      "median_age": 29.0
+    },
+    {
+      "group": "Q",
+      "passengers": 77,
+      "survived": 30,
+      "survival_rate_pct": 38.96,
+      "median_fare": 7.75,
+      "median_age": 27.0
+    },
+    {
+      "group": "S",
+      "passengers": 644,
+      "survived": 217,
+      "survival_rate_pct": 33.7,
+      "median_fare": 13.0,
+      "median_age": 28.0
+    },
+    {
+      "group": "Missing",
+      "passengers": 2,
+      "survived": 2,
+      "survival_rate_pct": 100.0,
+      "median_fare": 80.0,
+      "median_age": 50.0
+    }
+  ],
+  "survival_by_family_group": [
+    {
+      "group": "Large (5+)",
+      "passengers": 62,
+      "survived": 10,
+      "survival_rate_pct": 16.13,
+      "median_fare": 31.39,
+      "median_age": 11.0
+    },
+    {
+      "group": "Small (2-4)",
+      "passengers": 292,
+      "survived": 169,
+      "survival_rate_pct": 57.88,
+      "median_fare": 26.0,
+      "median_age": 28.0
+    },
+    {
+      "group": "Solo (1)",
+      "passengers": 537,
+      "survived": 163,
+      "survival_rate_pct": 30.35,
+      "median_fare": 8.14,
+      "median_age": 29.5
+    }
+  ],
+  "survival_by_has_cabin": [
+    {
+      "group": "0",
+      "passengers": 687,
+      "survived": 206,
+      "survival_rate_pct": 29.99,
+      "median_fare": 10.5,
+      "median_age": 26.0
+    },
+    {
+      "group": "1",
+      "passengers": 204,
+      "survived": 136,
+      "survival_rate_pct": 66.67,
+      "median_fare": 55.22,
+      "median_age": 36.0
+    }
+  ],
+  "survival_by_title": [
+    {
+      "group": "Master",
+      "passengers": 40,
+      "survived": 23,
+      "survival_rate_pct": 57.5,
+      "median_fare": 29.06,
+      "median_age": 3.5
+    },
+    {
+      "group": "Miss",
+      "passengers": 185,
+      "survived": 130,
+      "survival_rate_pct": 70.27,
+      "median_fare": 15.74,
+      "median_age": 21.0
+    },
+    {
+      "group": "Mr",
+      "passengers": 517,
+      "survived": 81,
+      "survival_rate_pct": 15.67,
+      "median_fare": 9.35,
+      "median_age": 30.0
+    },
+    {
+      "group": "Mrs",
+      "passengers": 126,
+      "survived": 100,
+      "survival_rate_pct": 79.37,
+      "median_fare": 26.0,
+      "median_age": 35.0
+    },
+    {
+      "group": "Rare/Other",
+      "passengers": 23,
+      "survived": 8,
+      "survival_rate_pct": 34.78,
+      "median_fare": 27.72,
+      "median_age": 48.5
+    }
+  ],
+  "survival_by_age_group": [
+    {
+      "group": "Adult (36-60)",
+      "passengers": 195,
+      "survived": 78,
+      "survival_rate_pct": 40.0,
+      "median_fare": 26.29,
+      "median_age": 44.0
+    },
+    {
+      "group": "Child (0-12)",
+      "passengers": 69,
+      "survived": 40,
+      "survival_rate_pct": 57.97,
+      "median_fare": 27.75,
+      "median_age": 4.0
+    },
+    {
+      "group": "Senior (60+)",
+      "passengers": 22,
+      "survived": 5,
+      "survival_rate_pct": 22.73,
+      "median_fare": 26.55,
+      "median_age": 64.5
+    },
+    {
+      "group": "Teen (13-18)",
+      "passengers": 70,
+      "survived": 30,
+      "survival_rate_pct": 42.86,
+      "median_fare": 11.5,
+      "median_age": 17.0
+    },
+    {
+      "group": "Young Adult (19-35)",
+      "passengers": 358,
+      "survived": 137,
+      "survival_rate_pct": 38.27,
+      "median_fare": 11.89,
+      "median_age": 26.0
+    },
+    {
+      "group": "Missing",
+      "passengers": 177,
+      "survived": 52,
+      "survival_rate_pct": 29.38,
+      "median_fare": 8.05,
+      "median_age": null
+    }
+  ],
+  "survival_by_pclass_sex": [
+    {
+      "pclass": 1,
+      "sex": "female",
+      "passengers": 94,
+      "survival_rate_pct": 96.81
+    },
+    {
+      "pclass": 1,
+      "sex": "male",
+      "passengers": 122,
+      "survival_rate_pct": 36.89
+    },
+    {
+      "pclass": 2,
+      "sex": "female",
+      "passengers": 76,
+      "survival_rate_pct": 92.11
+    },
+    {
+      "pclass": 2,
+      "sex": "male",
+      "passengers": 108,
+      "survival_rate_pct": 15.74
+    },
+    {
+      "pclass": 3,
+      "sex": "female",
+      "passengers": 144,
+      "survival_rate_pct": 50.0
+    },
+    {
+      "pclass": 3,
+      "sex": "male",
+      "passengers": 347,
+      "survival_rate_pct": 13.54
+    }
+  ]
+}
